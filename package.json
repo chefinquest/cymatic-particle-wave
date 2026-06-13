@@ -1,0 +1,22 @@
+{
+  "name": "cymatic-particle-wave",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A Three.js cymatics-inspired music visualizer with particle wave frequency distribution.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-basic-ssl": "latest",
+    "lil-gui": "^0.21.0",
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "@types/three": "^0.181.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.7"
+  }
+}
